@@ -43,6 +43,9 @@ for _, file in ipairs({
 	end
 end
 
+-- Ignore the Samsung's advertised HDR capability to keep fullscreen in SDR.
+hl.monitor({ output = "desc:Samsung Electric Company LS24DG30X H8CY300680", supports_hdr = -1 })
+
 -- Environment variables
 
 hl.env("XDG_CURRENT_DESKTOP", "Hyprland")

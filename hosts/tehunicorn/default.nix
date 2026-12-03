@@ -33,7 +33,7 @@
   # UDS DHCP/PXE provisioning on the dedicated USB Ethernet adapter only.
   # The enrollment UI remains loopback-only; do not trust the whole interface.
   networking.firewall.interfaces.enp195s0f4u1 = {
-    allowedUDPPorts = [ 67 69 ]; # DHCP server and TFTP bootloaders.
+    allowedUDPPorts = [ 67 69 123 ]; # DHCP, TFTP, and NTP for provisioning.
     allowedTCPPorts = [ 8080 ]; # Boot assets and read-only status.
   };
 
