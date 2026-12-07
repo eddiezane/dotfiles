@@ -12,7 +12,7 @@
   security.polkit.enable = true;
 
   # PAM:
-  # - sudo + hyprlock can use the Framework fingerprint reader.
+  # - sudo and polkit can use the Framework fingerprint reader through PAM.
   # - greetd + login auto-unlock the gnome-keyring on successful auth, so
   #   secrets are available to browsers/git/etc without a second password prompt.
   # NixOS auto-enables u2fAuth/fprintAuth on every PAM service when those
@@ -20,7 +20,7 @@
   # which surface accepts which factor.
   #
   # sudo:     YubiKey OR fingerprint OR password
-  # hyprlock: fingerprint OR password  (no YubiKey — tap shouldn't wake the box)
+  # hyprlock: password through PAM, fingerprint through Hyprlock's built-in support
   # polkit-1: fingerprint OR password  (1Password unlock authorizes via polkit;
   #           no YubiKey tap — see note below)
   # greetd:   password only            (physical-access boundary; once per cold boot)
@@ -32,7 +32,7 @@
     };
     hyprlock = {
       u2fAuth = false;
-      fprintAuth = true;
+      fprintAuth = false;
     };
     # 1Password's "unlock with system authentication" authorizes a polkit
     # action, so it runs the `polkit-1` PAM stack. Left unconfigured it

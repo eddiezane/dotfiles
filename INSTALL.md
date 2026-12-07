@@ -250,7 +250,7 @@ fprintd-enroll                  # default right index
 fprintd-enroll -f left-index    # add more if you want
 ```
 
-The flake's PAM stack accepts fingerprint on hyprlock (lockscreen) and sudo.
+Hyprlock uses its built-in fingerprint support. Sudo uses fingerprint through PAM.
 SDDM/greetd login is password-only by design — physical access boundary.
 
 ## I. Tailscale

@@ -134,9 +134,7 @@ in
   programs.hyprlock = {
     enable = true;
     settings = {
-      # Fingerprint-at-lock. PAM fprintAuth (security.nix) is necessary but not
-      # sufficient on current hyprlock — it also needs fingerprint enabled in
-      # its own auth block, otherwise only the password path is active.
+      # Hyprlock handles fingerprint verification directly through fprintd.
       auth = {
         fingerprint = {
           enabled = true;
