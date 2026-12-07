@@ -28,4 +28,9 @@
 
   # Layer the desktop home profile onto eddiezane's base home.
   home-manager.users.eddiezane.imports = [ ../../home/eddiezane/desktop.nix ];
+
+  # Keep dconf activation from starting GVFS before login and leaving a stale ~/.gvfs mount.
+  # TODO: Remove once the pinned Home Manager includes the fix:
+  # https://github.com/nix-community/home-manager/issues/10203
+  systemd.services.home-manager-eddiezane.environment.GIO_USE_VFS = "local";
 }
