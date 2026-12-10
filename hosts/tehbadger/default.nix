@@ -61,7 +61,7 @@
   services.fstrim.enable = true;
 
   services.k0s = {
-    enable = true;
+    enable = false;
     singleNode = true;
   };
 
