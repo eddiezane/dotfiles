@@ -124,11 +124,11 @@
         "uds-image-factory-src": "uds-image-factory-src"
       },
       "locked": {
-        "lastModified": 1796836794,
-        "narHash": "sha256-AAFn3tV9ZmayGRVPRZK5CoByET/6TjSfc0tmA0T0ED0=",
+        "lastModified": 1797099795,
+        "narHash": "sha256-9CFPvnb4vAkUjf22KopLs/sYPP8VLuJKksLL1DFQ+6w=",
         "ref": "refs/heads/main",
-        "rev": "53aaa7ed5caf16d53fe9d9e6f339d656051ef4e0",
-        "revCount": 290,
+        "rev": "60c9bc5bd310741c5d7374760f07a487623d8b34",
+        "revCount": 296,
         "type": "git",
         "url": "ssh://git@github.com/defenseunicorns-labs/nix-packages"
       },
@@ -268,11 +268,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "type": "github"
       },
       "original": {
@@ -648,11 +648,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796906369,
-        "narHash": "sha256-vEeIESsXzY8A7cbv5ZdZ47ManqEcfrxcX6qUUvoxqQU=",
+        "lastModified": 1797081500,
+        "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "0837393fc236f9decb96b58db40e637cef852410",
+        "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
         "type": "github"
       },
       "original": {
@@ -679,11 +679,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -945,16 +945,16 @@
     "uds-image-factory-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1792777677,
-        "narHash": "sha256-kmqd/Z67uNNLGlIADp4D4f9w5KaiTVYu9kgRZLnEXrU=",
-        "ref": "refs/tags/uds-image-factory/v0.9.1",
-        "rev": "e365afc5835ed3eab8d780c9b3c0d5bbea77a493",
-        "revCount": 399,
+        "lastModified": 1797031683,
+        "narHash": "sha256-9SIeWgcsu284PNFkkM/zhlxG3aO5wPr01h0DiSaTPZc=",
+        "ref": "refs/tags/uds-image-factory/v0.10.0",
+        "rev": "df269223bb09facdb97b0c9f5ba263e515c4ceba",
+        "revCount": 529,
         "type": "git",
         "url": "ssh://git@github.com/defenseunicorns/uds-image-factory"
       },
       "original": {
-        "ref": "refs/tags/uds-image-factory/v0.9.1",
+        "ref": "refs/tags/uds-image-factory/v0.10.0",
         "type": "git",
         "url": "ssh://git@github.com/defenseunicorns/uds-image-factory"
       }
