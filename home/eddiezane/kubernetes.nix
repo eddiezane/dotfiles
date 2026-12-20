@@ -9,7 +9,10 @@
     kind
     k3d
     k9s
-    skopeo   # OCI image transport / inspect / copy
+
+    # OCI registry tools
+    go-containerregistry
     oras
+    skopeo
   ];
 }

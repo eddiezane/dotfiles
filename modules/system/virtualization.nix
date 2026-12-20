@@ -35,7 +35,6 @@
   environment.systemPackages = with pkgs; [
     distrobox
     docker-credential-helpers
-    qemu_kvm
     swtpm
   ];
 }

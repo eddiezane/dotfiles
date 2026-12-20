@@ -15,7 +15,7 @@
     nodejs
     python3
     luajitPackages.luarocks
-    # ripgrep, fd, fzf -> packages.nix (general CLI tools)
+    # ripgrep is in home packages; fd and fzf are in system packages.
     # lazygit -> git.nix (git-adjacent)
   ];
 

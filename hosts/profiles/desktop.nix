@@ -1,8 +1,6 @@
 # Desktop/workstation profile: GUI + laptop bundle layered on top of the
 # server-safe base (hosts/common.nix). Imported by interactive hosts only
 # (tehunicorn); headless hosts like tehfox leave it out.
-{ pkgs, ... }:
-
 {
   imports = [
     ../../modules/system/audio.nix
@@ -22,9 +20,6 @@
   ];
 
   programs.nm-applet.enable = true; # NetworkManager tray applet (GUI)
-
-  # Framework laptop CLI. Useless off a Framework.
-  environment.systemPackages = [ pkgs.framework-tool ];
 
   # Layer the desktop home profile onto eddiezane's base home.
   home-manager.users.eddiezane.imports = [ ../../home/eddiezane/desktop.nix ];

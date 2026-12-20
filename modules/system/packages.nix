@@ -54,6 +54,7 @@
 
     # Hardware / firmware
     acpi
+    dmidecode
     powertop
     fwupd
     lm_sensors

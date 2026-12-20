@@ -7,21 +7,6 @@
 { pkgs, config, ... }:
 
 {
-  home.packages = with pkgs; [
-    oh-my-zsh
-    zsh
-    bat
-    eza
-    # Rust system-wide (no rustup; nightly/per-project goes through devShells + rust-overlay).
-    rustc
-    cargo
-    rustfmt
-    clippy
-    # GCloud as a single nix package (gke-auth plugin available via withExtraComponents).
-    google-cloud-sdk
-    # fzf, ripgrep, fd, jq, yq-go, direnv -> packages.nix (used by many things).
-  ];
-
   programs.zsh = {
     enable = true;
     enableCompletion = true;
@@ -48,13 +33,6 @@
       # MUST be a literal path (not '$HOME/...'). Evaluate at build time.
       custom = "${config.home.homeDirectory}/.oh-my-zsh-custom";
     };
-
-    # Carries over the relevant bits of the old ~/.zprofile. We don't replicate
-    # `source /etc/profile` (NixOS handles that itself) or the gcloud path.zsh.inc
-    # (not installed via nix yet — uncomment when you bring it in).
-    profileExtra = ''
-      # [[ -f /opt/gcloud/google-cloud-sdk/path.zsh.inc ]] && source /opt/gcloud/google-cloud-sdk/path.zsh.inc
-    '';
 
     initContent = ''
       DISABLE_AUTO_TITLE="true"

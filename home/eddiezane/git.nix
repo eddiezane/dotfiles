@@ -66,9 +66,7 @@
   '';
 
   home.packages = with pkgs; [
-    # gh is in packages.nix (also referenced inline as ${pkgs.gh} in the
-    # credential helper above — that resolution is independent of whether
-    # the binary is on PATH).
+    gh
     lazygit
     tig
     git-lfs

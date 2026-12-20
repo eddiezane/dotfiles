@@ -6,13 +6,15 @@
 {
   home.packages = with pkgs; [
     # CLI utilities
+    bat
     btop
-    direnv
+    eza
     gnupg
     htop
     inotify-tools
     jq
     noti
+    picocom
     pinentry-gnome3
     pwgen
     openssl
@@ -22,17 +24,25 @@
     tree
     yq-go
 
-    # Dev tooling (keep this list light; per-project devshells are the nix way)
+    # Development tools
     claude-code
     codex
     docker-compose
-    gh
     glow
+    google-cloud-sdk
+    pnpm
+    uv
+
+    # Go
     go
     gopls
     gotools
-    go-containerregistry
-    pnpm
-    uv
+
+    # Default Rust toolchain; project-specific toolchains come from devShells.
+    rustc
+    cargo
+    rustfmt
+    clippy
+    rust-analyzer
   ];
 }

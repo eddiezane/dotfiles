@@ -37,8 +37,6 @@
     vlc
     rapidraw
 
-    # JetBrains IDEs (all-you-can-eat license).
-    jetbrains.goland
     # The bundled Android emulator is a Qt app that ships no Wayland platform
     # plugin (only offscreen/linuxfb/minimal/xcb/vnc). With the session-wide
     # QT_QPA_PLATFORM=wayland it SIGABRTs on launch with no dialog, so AVDs
