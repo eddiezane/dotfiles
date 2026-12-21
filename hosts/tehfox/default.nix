@@ -1,6 +1,6 @@
 # tehfox — headless AI/inference server (Ryzen 5900X + RTX 3080).
 # Server-safe base only (no hosts/profiles/desktop.nix). WoL, no LUKS,
-# Ollama + Open WebUI (+ local SearXNG) over Tailscale.
+# Ollama, Open WebUI, and ComfyUI over Tailscale.
 { config, lib, pkgs, modulesPath, inputs, ... }:
 
 {
@@ -8,6 +8,7 @@
     (modulesPath + "/installer/scan/not-detected.nix")
     ../../modules/disko/btrfs.nix
     ./hardware.nix
+    ./comfyui.nix
   ];
 
   # 980 PRO (faster, hard-to-reach top slot → stays; the 970 EVO gets pulled
@@ -124,6 +125,6 @@
     };
   };
 
-  # Ollama/Open WebUI reachable on the tailnet only.
+  # Existing inference and automation ports on the tailnet.
   networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 5678 11434 8080 ];
 }
