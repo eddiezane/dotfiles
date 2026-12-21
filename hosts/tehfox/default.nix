@@ -8,7 +8,7 @@
     (modulesPath + "/installer/scan/not-detected.nix")
     ../../modules/disko/btrfs.nix
     ./hardware.nix
-    ./comfyui.nix
+    # ./comfyui.nix
   ];
 
   # 980 PRO (faster, hard-to-reach top slot → stays; the 970 EVO gets pulled
