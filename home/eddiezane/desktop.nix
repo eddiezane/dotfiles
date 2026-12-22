@@ -19,6 +19,7 @@
     firefox
     google-chrome
     ladybird
+    pdfcraft
     signal-desktop
     slack
     # Electron's safe-storage auto-detection picks `basic` on Hyprland, which
